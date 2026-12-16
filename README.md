@@ -77,17 +77,17 @@ Nottingham, UK &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/jeevesh-singal
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/jeevesh2515/finsentinel-case-study">FinSentinel AML Engine</a></h3>
-      <p><b>Local-first AML investigation with audit-logged cases.</b></p>
+      <h3>🛡️ <a href="https://github.com/jeevesh2515/finsentinel-case-study">FinSentinel · AML investigation prototype</a></h3>
+      <p><b>Local case drafting with evidence citations and human review.</b></p>
       <ul>
         <li><b>Isolation:</b> Postgres RLS and an append-only audit trail.</li>
-        <li><b>Speed:</b> Evidence packs 1,070 ms &rarr; 44 ms p50, CI-gated.</li>
-        <li><b>Rigour:</b> 771 tests, 29/29 release checks.</li>
+        <li><b>Fine-tuning:</b> Ministral 3 3B with QLoRA, served locally via Ollama.</li>
+        <li><b>Evaluation:</b> 279/280 synthetic cases passed automated drafting checks, up from 3/280 for the base model.</li>
       </ul>
       <p>
         <a href="https://github.com/jeevesh2515/finsentinel-case-study"><img src="https://img.shields.io/badge/Case_Study-Public-0ea5e9?style=flat-square&logo=github&logoColor=white" /></a>
         <a href="https://finsentinel-chi.vercel.app/"><img src="https://img.shields.io/badge/Showcase-Vercel-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <img src="https://img.shields.io/badge/Tests-771_Passing-22c55e?style=flat-square&logo=pytest&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tests-698_unit_%2B_211_integration-22c55e?style=flat-square&logo=pytest&logoColor=white" alt="Merged baseline, 698 unit and 211 integration tests" />
         <img src="https://img.shields.io/badge/Postgres-RLS-336791?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
@@ -174,6 +174,7 @@ Nottingham, UK &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/jeevesh-singal
 ## 🛠️ Technical Stack
 
 ```
+Model tuning   : QLoRA, synthetic datasets, model evaluation, GGUF, Ollama
 Agents & RAG   : LangGraph, LangChain, MCP, hybrid BM25 + RRF, ChromaDB, LanceDB
 Voice          : Amazon Connect, Lex V2, Polly, Lambda, WebSockets, Supabase Realtime
 Evals & Safety : LangSmith, RAGAS, golden sets, grounding guards, fail-closed gates
