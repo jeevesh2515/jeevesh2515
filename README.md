@@ -87,7 +87,7 @@ Nottingham, UK &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/jeevesh-singal
       <p>
         <a href="https://github.com/jeevesh2515/finsentinel-case-study"><img src="https://img.shields.io/badge/Case_Study-Public-0ea5e9?style=flat-square&logo=github&logoColor=white" /></a>
         <a href="https://finsentinel-chi.vercel.app/"><img src="https://img.shields.io/badge/Showcase-Vercel-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <img src="https://img.shields.io/badge/Tests-698_unit_%2B_211_integration-22c55e?style=flat-square&logo=pytest&logoColor=white" alt="Merged baseline, 698 unit and 211 integration tests" />
+        <img src="https://img.shields.io/badge/Tests-707_unit_%2B_212_integration-22c55e?style=flat-square&logo=pytest&logoColor=white" alt="Merged baseline, 707 unit and 212 integration tests" />
         <img src="https://img.shields.io/badge/Postgres-RLS-336791?style=flat-square&logo=postgresql&logoColor=white" />
       </p>
     </td>
