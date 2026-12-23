@@ -63,16 +63,16 @@ Nottingham, UK &nbsp;•&nbsp; [LinkedIn](https://linkedin.com/in/jeevesh-singal
   <tr>
     <td width="50%" valign="top">
       <h3>🎙️ <a href="https://github.com/jeevesh2515/voxflow-voice-agent-case-study">VoxFlow Voice Agent</a></h3>
-      <p><b>Inbound voice agent for logistics desks, in supervised pilot.</b></p>
+      <p><b>Inbound voice agent for logistics desks. Pre-pilot, tested on live calls.</b></p>
       <ul>
         <li><b>Pipeline:</b> Connect + Lex V2 &rarr; signed Lambda &rarr; FastAPI on Groq.</li>
-        <li><b>Tool safety:</b> 22 identity-scoped tools, 2FA caller checks.</li>
-        <li><b>Evidence:</b> 963 tests, a threat model, published limits.</li>
+        <li><b>Tool safety:</b> 20 tools, with a PIN, read-back and spoken yes before order edits.</li>
+        <li><b>Evidence:</b> 1,700+ backend tests, a threat model, published limits.</li>
       </ul>
       <p>
         <a href="https://github.com/jeevesh2515/voxflow-voice-agent-case-study"><img src="https://img.shields.io/badge/Case_Study-Public-0ea5e9?style=flat-square&logo=github&logoColor=white" /></a>
         <a href="https://www.voxflow.cc/"><img src="https://img.shields.io/badge/Site-voxflow.cc-0ea5e9?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <img src="https://img.shields.io/badge/Tests-963_Passing-22c55e?style=flat-square&logo=pytest&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tests-1%2C700%2B_Passing-22c55e?style=flat-square&logo=pytest&logoColor=white" />
         <img src="https://img.shields.io/badge/Amazon_Connect-Lex_V2-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
       </p>
     </td>
